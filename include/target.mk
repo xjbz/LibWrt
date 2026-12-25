@@ -62,8 +62,7 @@ DEFAULT_PACKAGES.router:=\
 DEFAULT_PACKAGES.tweak:=\
 	block-mount \
 	default-settings-chn \
-	kmod-nf-nathelper \
-	luci
+	kmod-nf-nathelper
 
 ifneq ($(DUMP),)
   all: dumpinfo
